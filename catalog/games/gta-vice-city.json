@@ -1,0 +1,39 @@
+{
+  "id": "gtavc",
+  "package": "com.rockstargames.gtavc",
+  "compatibility": "experimental",
+  "cheats": [
+    {
+      "label": "Vida",
+      "code": "ASPIRINE"
+    },
+    {
+      "label": "Colete",
+      "code": "PRECIOUSPROTECTION"
+    },
+    {
+      "label": "Armas 1",
+      "code": "THUGSTOOLS"
+    },
+    {
+      "label": "Armas 2",
+      "code": "PROFESSIONALTOOLS"
+    },
+    {
+      "label": "Armas 3",
+      "code": "NUTTERTOOLS"
+    },
+    {
+      "label": "Tanque",
+      "code": "PANZER"
+    },
+    {
+      "label": "Remover procurado",
+      "code": "LEAVEMEALONE"
+    },
+    {
+      "label": "Tempo ensolarado",
+      "code": "ALOVELYDAY"
+    }
+  ]
+}

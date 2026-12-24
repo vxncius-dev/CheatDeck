@@ -1,0 +1,2 @@
+# Android MVP
+Experimental IME + overlay. Enable overlay, enable and select CheatDeck IME, then launch GTA VC. Test ASPIRINE first. Android may not expose an InputConnection for the game; if so this approach cannot inject keys. No root, accessibility service, internet or memory modifications. Restore your normal keyboard after playing. The initial catalog is not verified on Android. Debug APK available as an Actions artifact if CI succeeds.
